@@ -1,0 +1,140 @@
+import type { Recognition } from '../types';
+
+export const RECOGNITIONS: Recognition[] = [
+  {
+    id: 'r1',
+    type: 'peer-appreciation',
+    fromId: 'u3',
+    toId: 'u4',
+    title: 'Above & Beyond — Project Delivery',
+    message: 'Sneha single-handedly refactored our entire data pipeline under a tight deadline and delivered with zero bugs. The performance improved by 3x and the customer was absolutely thrilled. This is what ownership looks like! 🙌',
+    publishedAt: '2026-05-20T10:00:00Z',
+    reactions: [
+      { emoji: '👏', label: 'Clap', userIds: ['u2', 'u5', 'u6', 'u7', 'u10'] },
+      { emoji: '🌟', label: 'Star', userIds: ['u1', 'u9'] },
+    ],
+    comments: [
+      { id: 'rc1', authorId: 'u5', content: 'Well deserved! Sneha is an absolute rockstar! 🚀', createdAt: '2026-05-20T11:00:00Z', likes: ['u3', 'u4'] },
+      { id: 'rc2', authorId: 'u1', content: 'This is the kind of ownership that makes ConnectHQ special. Proud of you!', createdAt: '2026-05-20T12:00:00Z', likes: ['u3', 'u4', 'u5'] },
+    ],
+    approved: true,
+    badge: '⚡',
+  },
+  {
+    id: 'r2',
+    type: 'achievement',
+    toId: 'u7',
+    title: '🎯 Deal of the Quarter — Vikram closes ₹2.4Cr Enterprise Deal!',
+    message: 'Vikram and the sales team closed our largest ever single enterprise deal at ₹2.4 Crore ARR with a Fortune 500 retail company. This was a 6-month sales cycle with 5 decision makers. Incredible persistence, world-class presentation, and true consultative selling at its best.',
+    publishedAt: '2026-05-18T09:00:00Z',
+    reactions: [
+      { emoji: '🎉', label: 'Celebrate', userIds: ['u1', 'u2', 'u3', 'u4', 'u5', 'u8', 'u9', 'u10'] },
+      { emoji: '🔥', label: 'Fire', userIds: ['u6', 'u11', 'u13'] },
+    ],
+    comments: [
+      { id: 'rc3', authorId: 'u1', content: 'Massive!! This is a watershed moment for ConnectHQ. Thank you Vikram team! 🏆', createdAt: '2026-05-18T10:00:00Z', likes: ['u2', 'u3', 'u7'] },
+    ],
+    approved: true,
+    badge: '🎯',
+  },
+  {
+    id: 'r3',
+    type: 'new-joinee',
+    toId: 'u15',
+    title: 'Welcome to the ConnectHQ Family, Rahul! 🎊',
+    message: 'We are so excited to welcome Rahul Bansal to the Engineering team as our Junior Developer! Rahul joins us fresh from his Computer Science degree and is already making waves with his enthusiasm and quick learning. Welcome aboard, Rahul — the best chapter of your career starts now! 🚀',
+    publishedAt: '2026-05-02T09:00:00Z',
+    reactions: [
+      { emoji: '👋', label: 'Wave', userIds: ['u1', 'u2', 'u3', 'u4', 'u5', 'u6'] },
+      { emoji: '🎊', label: 'Party', userIds: ['u7', 'u8', 'u9'] },
+    ],
+    comments: [
+      { id: 'rc4', authorId: 'u3', content: 'Welcome Rahul! The engineering team is super excited to have you. 😊', createdAt: '2026-05-02T10:00:00Z', likes: ['u15', 'u4'] },
+      { id: 'rc5', authorId: 'u5', content: 'Welcome! Feel free to ping me anytime if you need help getting set up!', createdAt: '2026-05-02T11:00:00Z', likes: ['u15'] },
+    ],
+    approved: true,
+  },
+  {
+    id: 'r4',
+    type: 'new-joinee',
+    toId: 'u13',
+    title: 'Welcome Siddharth to the Sales Dream Team! 🌟',
+    message: 'Meet Siddharth Rao, our new Senior Sales Executive joining the Sales team based out of Delhi! Siddharth brings 4 years of enterprise sales experience and a stellar track record. We are thrilled to have his energy and expertise with us!',
+    publishedAt: '2026-03-04T09:00:00Z',
+    reactions: [
+      { emoji: '👋', label: 'Wave', userIds: ['u1', 'u2', 'u7', 'u8', 'u12'] },
+      { emoji: '🎉', label: 'Celebrate', userIds: ['u3', 'u4'] },
+    ],
+    comments: [
+      { id: 'rc6', authorId: 'u7', content: 'Welcome Siddharth! So happy to have you on the team. Big things ahead! 🚀', createdAt: '2026-03-04T10:00:00Z', likes: ['u13'] },
+    ],
+    approved: true,
+  },
+  {
+    id: 'r5',
+    type: 'peer-appreciation',
+    fromId: 'u10',
+    toId: 'u6',
+    title: 'Design Magic ✨ — Ananya nails the product redesign',
+    message: 'Ananya completely redesigned our onboarding flow in record time and the results speak for themselves — activation rate jumped from 42% to 67%! Her user research was thorough, her designs were pixel perfect, and her collaboration with the engineering team was seamless. You are a design rockstar! ✨',
+    publishedAt: '2026-05-15T10:00:00Z',
+    reactions: [
+      { emoji: '✨', label: 'Sparkle', userIds: ['u1', 'u2', 'u3', 'u5'] },
+      { emoji: '👏', label: 'Clap', userIds: ['u7', 'u8', 'u9'] },
+    ],
+    comments: [
+      { id: 'rc7', authorId: 'u3', content: 'That onboarding flow is gorgeous! Great work Ananya 🎨', createdAt: '2026-05-15T11:00:00Z', likes: ['u6', 'u10'] },
+    ],
+    approved: true,
+    badge: '🎨',
+  },
+  {
+    id: 'r6',
+    type: 'work-anniversary',
+    toId: 'u3',
+    title: '🎂 Happy 6-Year Work Anniversary, Rohan!',
+    message: 'Six years of incredible contributions, innovative solutions, and exceptional leadership. Rohan has been there from the early days and has been instrumental in building our engineering culture and taking us from a 3-person tech team to an 18-person engineering powerhouse. Here\'s to many more! 🥂',
+    publishedAt: '2026-06-01T09:00:00Z',
+    reactions: [
+      { emoji: '🎂', label: 'Cake', userIds: ['u1', 'u2', 'u4', 'u5', 'u6', 'u7', 'u8', 'u9', 'u10'] },
+      { emoji: '❤️', label: 'Love', userIds: ['u11', 'u12', 'u13', 'u14'] },
+    ],
+    comments: [
+      { id: 'rc8', authorId: 'u1', content: 'Rohan you have been our engineering backbone. Cannot imagine ConnectHQ without you! 🙏', createdAt: '2026-06-01T10:00:00Z', likes: ['u2', 'u3', 'u4'] },
+    ],
+    approved: true,
+    badge: '🎂',
+  },
+  {
+    id: 'r7',
+    type: 'spotlight',
+    toId: 'u14',
+    title: '💡 Employee Spotlight: Nisha Verma — The Invisible Force',
+    message: 'This month\'s spotlight shines on Nisha Verma, our Operations Lead who quietly ensures everything runs like clockwork. From vendor management to process optimization to cross-team coordination — Nisha\'s fingerprints are on everything that works well at ConnectHQ. Her operational efficiency work alone saved us ₹30L in Q1. This is excellence in action! 💪',
+    publishedAt: '2026-05-05T09:00:00Z',
+    reactions: [
+      { emoji: '🌟', label: 'Star', userIds: ['u1', 'u2', 'u3', 'u4', 'u5'] },
+      { emoji: '👏', label: 'Clap', userIds: ['u6', 'u7', 'u8', 'u9'] },
+    ],
+    comments: [],
+    approved: true,
+    badge: '💡',
+  },
+  {
+    id: 'r8',
+    type: 'peer-appreciation',
+    fromId: 'u4',
+    toId: 'u11',
+    title: 'Infrastructure Hero 🦸 — Aditya kept us running during peak load',
+    message: 'During our biggest product launch last week, Aditya was on call for 36 straight hours ensuring zero downtime. Our systems handled 10x normal traffic without a single incident. Aditya, you are our unsung hero and we see you! 🙌',
+    publishedAt: '2026-05-12T10:00:00Z',
+    reactions: [
+      { emoji: '🦸', label: 'Hero', userIds: ['u3', 'u5', 'u10', 'u1'] },
+      { emoji: '💪', label: 'Strong', userIds: ['u6', 'u7'] },
+    ],
+    comments: [
+      { id: 'rc9', authorId: 'u3', content: 'Absolutely hero behavior. Thank you Aditya! 🙏', createdAt: '2026-05-12T11:00:00Z', likes: ['u4', 'u11'] },
+    ],
+    approved: true,
+  },
+];
